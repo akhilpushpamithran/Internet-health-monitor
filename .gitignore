@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Local logs and device mappings
+*.log
+network_devices.json
